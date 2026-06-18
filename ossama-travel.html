@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة أسامة الكليبي | للسفريات والسياحة والخدمات المقدسة</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=El+Messiri:wght@400;500;600;700&display=swap');
+
+        :root {
+            --deep-navy: #0d1b2a;
+            --navy: #1b2838;
+            --gold-spiritual: #c9a84c;
+            --gold-light: #f0d68a;
+            --gold-pale: #faf0d7;
+            --white-soft: #fdfcfa;
+            --text-dark: #1a1a1a;
+            --text-muted: #5c5544;
+            --border-subtle: #e5ded0;
+            --shadow-spiritual: 0 8px 40px rgba(0,0,0,0.06);
+            --radius: 14px;
+            --radius-lg: 22px;
+            --radius-xl: 30px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: #fdfcf9;
+            color: var(--text-dark);
+            line-height: 1.7;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* ==================== خلفية روحانية ==================== */
+        .spiritual-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none; z-index: 0; opacity: 0.025;
+        }
+
+        /* ================================================================
+           الهيدر الروحاني - تصميم النور والإشراق
+           ================================================================ */
+        .heavenly-header {
+            position: relative;
+            background: linear-gradient(180deg, #fefefe 0%, #fdf9f0 30%, #faf3e0 60%, #f7edd0 100%);
+            overflow: hidden;
+            z-index: 10;
+            border-bottom: 1px solid rgba(201,168,76,0.25);
+        }
+
+        /* أشعة النور المنبعثة من الأعلى */
+        .divine-rays {
+            position: absolute;
+            top: -300px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 900px;
+            height: 700px;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.12;
+        }
+
+        /* جزيئات نورانية */
+        .light-particles {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none; z-index: 2;
+        }
+
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: #c9a84c;
+            border-radius: 50%;
+            animation: floatUp 8s infinite ease-in;
+            opacity: 0;
+        }
+
+        .particle:nth-child(1) { left: 15%; animation-delay: 0s; animation-duration: 7s; }
+        .particle:nth-child(2) { left: 30%; animation-delay: 1.5s; animation-duration: 9s; }
+        .particle:nth-child(3) { left: 50%; animation-delay: 3s; animation-duration: 8s; }
+        .particle:nth-child(4) { left: 68%; animation-delay: 4.5s; animation-duration: 10s; }
+        .particle:nth-child(5) { left: 82%; animation-delay: 2s; animation-duration: 7.5s; }
+        .particle:nth-child(6) { left: 22%; animation-delay: 5s; animation-duration: 8.5s; }
+        .particle:nth-child(7) { left: 58%; animation-delay: 0.8s; animation-duration: 9.5s; }
+        .particle:nth-child(8) { left: 75%; animation-delay: 3.5s; animation-duration: 6.5s; }
+
+        @keyframes floatUp {
+            0% { opacity: 0; transform: translateY(400px) scale(0); }
+            10% { opacity: 0.8; }
+            30% { opacity: 0.3; }
+            60% { opacity: 0.6; }
+            90% { opacity: 0.1; }
+            100% { opacity: 0; transform: translateY(-50px) scale(1.5); }
+        }
+
+        /* المحتوى */
+        .heavenly-inner {
+            position: relative;
+            z-index: 5;
+            text-align: center;
+            padding: 50px 30px 55px;
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        /* القبة الروحانية */
+        .dome-wrapper {
+            display: inline-block;
+            margin-bottom: 22px;
+            position: relative;
+        }
+
+        .dome-svg {
+            width: 100px;
+            height: 100px;
+            filter: drop-shadow(0 8px 24px rgba(201,168,76,0.35));
+            animation: domeGlow 4s ease-in-out infinite;
+        }
+
+        @keyframes domeGlow {
+            0%, 100% { filter: drop-shadow(0 8px 24px rgba(201,168,76,0.35)); }
+            50% { filter: drop-shadow(0 8px 35px rgba(201,168,76,0.55)); }
+        }
+
+        /* هالة حول القبة */
+        .dome-aura {
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 1.5px solid rgba(201,168,76,0.2);
+            animation: auraPulse 3.5s ease-in-out infinite;
+        }
+
+        .dome-aura:nth-child(2) {
+            width: 155px;
+            height: 155px;
+            border-width: 0.8px;
+            animation-delay: 0.8s;
+            opacity: 0.5;
+        }
+
+        @keyframes auraPulse {
+            0%, 100% { transform: translate(-50%, -50%) scale(0.95); opacity: 0.4; }
+            50% { transform: translate(-50%, -50%) scale(1.08); opacity: 0.8; }
+        }
+
+        /* اسم المؤسسة */
+        .sacred-title {
+            font-family: 'El Messiri', 'Cairo', sans-serif;
+            font-size: 2.4rem;
+            font-weight: 700;
+            color: #3a2c10;
+            letter-spacing: 2px;
+            margin-bottom: 4px;
+            text-shadow: 0 2px 10px rgba(201,168,76,0.2);
+        }
+
+        .sacred-subtitle {
+            font-size: 0.85rem;
+            color: #8b7435;
+            letter-spacing: 5px;
+            font-weight: 500;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        /* ==================== مسرح العبارات الروحانية ==================== */
+        .spiritual-stage {
+            position: relative;
+            min-height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            background: rgba(255,255,255,0.5);
+            border-radius: 24px;
+            padding: 20px 25px;
+            border: 1px solid rgba(201,168,76,0.2);
+            box-shadow: 0 4px 30px rgba(0,0,0,0.03);
+            backdrop-filter: blur(4px);
+        }
+
+        .spiritual-line {
+            position: absolute;
+            width: 100%;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(18px);
+            pointer-events: none;
+            transition: all 0.8s cubic-bezier(0.22, 0.61, 0.36, 1);
+            padding: 0 15px;
+        }
+
+        .spiritual-line.revealed {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+
+        .spiritual-line.fading {
+            opacity: 0;
+            transform: translateY(-22px);
+            transition: all 0.5s cubic-bezier(0.55, 0.06, 0.68, 0.19);
+        }
+
+        /* ستايلات */
+        .sl-labbaik {
+            font-family: 'Amiri', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #6b4f1a;
+            text-shadow: 0 0 30px rgba(201,168,76,0.4), 0 0 60px rgba(201,168,76,0.15);
+            letter-spacing: 4px;
+        }
+
+        .sl-service {
+            font-family: 'Cairo', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #5c4a2a;
+            font-style: italic;
+            line-height: 2;
+        }
+
+        .sl-verse {
+            font-family: 'Amiri', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #8b6914;
+            text-shadow: 0 0 15px rgba(201,168,76,0.25);
+        }
+
+        .sl-honor {
+            font-family: 'Cairo', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 400;
+            color: #7a6a45;
+            letter-spacing: 2px;
+        }
+
+        /* فاصل SVG */
+        .sacred-divider {
+            display: block;
+            margin: 6px auto 0;
+            width: 190px;
+            height: 12px;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .sacred-divider.visible {
+            opacity: 0.75;
+        }
+
+        .sacred-divider path {
+            stroke: #c9a84c;
+            stroke-width: 1.6;
+            fill: none;
+            stroke-linecap: round;
+            stroke-dasharray: 170;
+            stroke-dashoffset: 170;
+            animation: holyDraw 2.2s ease-in-out forwards;
+        }
+
+        @keyframes holyDraw {
+            0% { stroke-dashoffset: 170; }
+            100% { stroke-dashoffset: 0; }
+        }
+
+        /* نقاط روحانية */
+        .prayer-dots {
+            display: flex;
+            gap: 9px;
+            justify-content: center;
+            margin-top: 15px;
+        }
+
+        .prayer-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #d4c5a0;
+            cursor: pointer;
+            transition: all 0.45s ease;
+        }
+
+        .prayer-dot.chosen {
+            background: #8b6914;
+            box-shadow: 0 0 14px rgba(139,105,20,0.6);
+            width: 26px;
+            border-radius: 9px;
+        }
+
+        /* ==================== باقي الصفحة ==================== */
+        .main-section {
+            position: relative;
+            z-index: 2;
+            max-width: 680px;
+            margin: -10px auto 45px;
+            padding: 0 20px;
+        }
+
+        .pure-card {
+            background: #fff;
+            border-radius: var(--radius-xl);
+            padding: 38px 32px;
+            box-shadow: var(--shadow-spiritual);
+            border: 1px solid #e8e0d0;
+            position: relative;
+        }
+
+        .pure-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 25px; right: 25px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #f0d68a, #c9a84c, #f0d68a, transparent);
+            border-radius: 2px;
+        }
+
+        .bism-wrap {
+            text-align: center;
+            margin-bottom: 6px;
+        }
+
+        .bism-wrap svg {
+            width: 180px;
+            height: auto;
+        }
+
+        .card-h2 {
+            text-align: center;
+            color: #2c2416;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .card-h2 .star-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .field {
+            margin-bottom: 16px;
+        }
+
+        .field label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #3a2c10;
+            font-size: 0.9rem;
+        }
+
+        .input-group {
+            position: relative;
+        }
+
+        .input-group .pref-icon {
+            position: absolute;
+            right: 13px;
+            top: 50%;
+            transform: translateY(-50%);
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .input-group .pref-icon svg {
+            width: 19px;
+            height: 19px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px 42px 12px 14px;
+            border: 1.5px solid #e5ded0;
+            border-radius: var(--radius);
+            font-family: 'Cairo', sans-serif;
+            font-size: 0.93rem;
+            background: #fefdfa;
+            transition: all 0.3s ease;
+            color: #1a1a1a;
+            position: relative;
+            z-index: 1;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #c9a84c;
+            box-shadow: 0 0 0 4px rgba(201,168,76,0.07);
+            background: #fffefb;
+        }
+
+        input[type="file"] { padding: 10px 12px; cursor: pointer; }
+
+        .btn-holy {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #8b6914 0%, #6b4f1a 100%);
+            border: none;
+            color: #faf0d7;
+            font-size: 1.15rem;
+            font-weight: 700;
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+            letter-spacing: 1px;
+            transition: all 0.35s ease;
+            font-family: 'Cairo', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 6px 22px rgba(107,79,26,0.35);
+        }
+
+        .btn-holy:hover {
+            background: linear-gradient(135deg, #9a7a20 0%, #7a5a20 100%);
+            box-shadow: 0 10px 30px rgba(107,79,26,0.5);
+            transform: translateY(-2px);
+            color: #fff;
+        }
+
+        .btn-holy:active { transform: translateY(1px); }
+
+        .btn-holy .btn-svg svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .footer-holy {
+            position: relative;
+            z-index: 2;
+            background: #fdf9f0;
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 2px solid rgba(201,168,76,0.3);
+        }
+
+        .footer-holy .ft-ornament svg {
+            width: 210px;
+            height: 22px;
+            display: block;
+            margin: 0 auto 12px;
+        }
+
+        .footer-holy p {
+            color: #5c5544;
+            margin: 4px 0;
+            font-size: 0.88rem;
+        }
+
+        .footer-holy .dev {
+            font-weight: 700;
+            color: #3a2c10;
+            font-size: 0.95rem;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 600px) {
+            .sacred-title { font-size: 1.7rem; }
+            .sl-labbaik { font-size: 1.8rem; }
+            .sl-verse { font-size: 1.15rem; }
+            .sl-service { font-size: 0.95rem; }
+            .heavenly-inner { padding: 35px 16px 40px; }
+            .spiritual-stage { padding: 15px 16px; border-radius: 18px; }
+            .pure-card { padding: 25px 16px; border-radius: var(--radius-lg); }
+            .spiritual-stage { min-height: 110px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- خلفية روحانية -->
+    <svg class="spiritual-bg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+        <defs>
+            <pattern id="holyPattern" x="0" y="0" width="50" height="50" patternUnits="userSpaceOnUse">
+                <circle cx="25" cy="25" r="1.5" fill="%23c9a84c" opacity="0.6"/>
+                <circle cx="0" cy="0" r="0.7" fill="%23c9a84c" opacity="0.3"/>
+                <circle cx="50" cy="0" r="0.7" fill="%23c9a84c" opacity="0.3"/>
+                <circle cx="0" cy="50" r="0.7" fill="%23c9a84c" opacity="0.3"/>
+                <circle cx="50" cy="50" r="0.7" fill="%23c9a84c" opacity="0.3"/>
+            </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(%23holyPattern)"/>
+    </svg>
+
+    <!-- ================================================================
+         الهيدر الروحاني
+         ================================================================ -->
+    <header class="heavenly-header">
+        <!-- أشعة النور -->
+        <svg class="divine-rays" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+            <defs>
+                <radialGradient id="divineLight" cx="50%" cy="0%" r="70%">
+                    <stop offset="0%" stop-color="%23c9a84c" stop-opacity="0.5"/>
+                    <stop offset="25%" stop-color="%23f0d68a" stop-opacity="0.2"/>
+                    <stop offset="60%" stop-color="%23faf0d7" stop-opacity="0.05"/>
+                    <stop offset="100%" stop-color="%23faf0d7" stop-opacity="0"/>
+                </radialGradient>
+            </defs>
+            <rect width="100%" height="100%" fill="url(%23divineLight)"/>
+            <!-- خطوط الأشعة -->
+            <line x1="450" y1="0" x2="100" y2="700" stroke="%23c9a84c" stroke-width="0.4" opacity="0.2"/>
+            <line x1="450" y1="0" x2="250" y2="700" stroke="%23c9a84c" stroke-width="0.3" opacity="0.15"/>
+            <line x1="450" y1="0" x2="400" y2="700" stroke="%23c9a84c" stroke-width="0.5" opacity="0.25"/>
+            <line x1="450" y1="0" x2="500" y2="700" stroke="%23c9a84c" stroke-width="0.5" opacity="0.25"/>
+            <line x1="450" y1="0" x2="650" y2="700" stroke="%23c9a84c" stroke-width="0.3" opacity="0.15"/>
+            <line x1="450" y1="0" x2="800" y2="700" stroke="%23c9a84c" stroke-width="0.4" opacity="0.2"/>
+        </svg>
+
+        <!-- جزيئات نورانية -->
+        <div class="light-particles">
+            <span class="particle"></span>
+            <span class="particle"></span>
+            <span class="particle"></span>
+            <span class="particle"></span>
+            <span class="particle"></span>
+            <span class="particle"></span>
+            <span class="particle"></span>
+            <span class="particle"></span>
+        </div>
+
+        <div class="heavenly-inner">
+            <!-- القبة الروحانية -->
+            <div class="dome-wrapper">
+                <div class="dome-aura"></div>
+                <div class="dome-aura"></div>
+                <svg class="dome-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+                    <defs>
+                        <linearGradient id="domeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="%23f0d68a"/>
+                            <stop offset="40%" stop-color="%23c9a84c"/>
+                            <stop offset="100%" stop-color="%238b6914"/>
+                        </linearGradient>
+                        <filter id="domeFilter">
+                            <feGaussianBlur stdDeviation="1.5" result="blur"/>
+                            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                        </filter>
+                    </defs>
+                    <!-- قبة -->
+                    <path d="M20 65 Q20 15 50 10 Q80 15 80 65" fill="none" stroke="url(%23domeGold)" stroke-width="2.5" filter="url(%23domeFilter)"/>
+                    <!-- نجمة داخل القبة -->
+                    <polygon points="50,22 56,42 76,46 60,60 63,80 50,72 37,80 40,60 24,46 44,42" fill="none" stroke="url(%23domeGold)" stroke-width="1.5" opacity="0.8"/>
+                    <!-- هلال -->
+                    <path d="M40 55 Q50 45 60 55 Q55 52 50 54 Q45 52 40 55" fill="url(%23domeGold)" opacity="0.6"/>
+                    <!-- قاعدة -->
+                    <line x1="15" y1="68" x2="85" y2="68" stroke="url(%23domeGold)" stroke-width="2"/>
+                    <rect x="10" y="68" width="80" height="4" rx="2" fill="url(%23domeGold)" opacity="0.7"/>
+                    <!-- نقاط زينة -->
+                    <circle cx="30" cy="50" r="2" fill="%23f0d68a" opacity="0.7"/>
+                    <circle cx="70" cy="50" r="2" fill="%23f0d68a" opacity="0.7"/>
+                </svg>
+            </div>
+
+            <h1 class="sacred-title">مؤسسة أسامة الكليبي</h1>
+            <p class="sacred-subtitle">للسفريات والسياحة والخدمات المقدسة</p>
+
+            <!-- مسرح العبارات -->
+            <div class="spiritual-stage" id="spiritualStage">
+                <div class="spiritual-line sl-labbaik" data-sl="0">✨ لبيك اللهم لبيك ✨</div>
+                <div class="spiritual-line sl-service" data-sl="1">"نختصر المسافات ونخدم ضيوف الرحمن بأمانة وإتقان"</div>
+                <div class="spiritual-line sl-verse" data-sl="2">﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ﴾</div>
+                <div class="spiritual-line sl-honor" data-sl="3">﴿ وَمَنْ يُعَظِّمْ شَعَائِرَ اللَّهِ فَإِنَّهَا مِنْ تَقْوَى الْقُلُوبِ ﴾</div>
+
+                <svg class="sacred-divider" id="sacredDivider" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 12">
+                    <path d="M10 6 Q55 1 95 6 Q135 11 180 6" stroke="%23c9a84c" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+                </svg>
+            </div>
+
+            <!-- نقاط -->
+            <div class="prayer-dots" id="prayerDots">
+                <span class="prayer-dot chosen" data-pd="0"></span>
+                <span class="prayer-dot" data-pd="1"></span>
+                <span class="prayer-dot" data-pd="2"></span>
+                <span class="prayer-dot" data-pd="3"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== باقي الصفحة ==================== -->
+    <main class="main-section">
+        <div class="pure-card">
+            <div class="bism-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 65" width="180" height="auto">
+                    <defs>
+                        <linearGradient id="bismGrad5" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="%233a2c10"/>
+                            <stop offset="50%" stop-color="%236b4f1a"/>
+                            <stop offset="100%" stop-color="%233a2c10"/>
+                        </linearGradient>
+                    </defs>
+                    <text x="100" y="42" text-anchor="middle" font-family="Amiri, serif" font-size="35" font-weight="700" fill="url(%23bismGrad5)">﷽</text>
+                    <rect x="18" y="8" width="164" height="47" rx="8" fill="none" stroke="%23c9a84c" stroke-width="0.7" opacity="0.5"/>
+                </svg>
+            </div>
+
+            <div class="card-h2">
+                <span class="star-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23c9a84c"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9"/></svg></span>
+                بوابة تقديم المعاملات الإلكترونية
+                <span class="star-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23c9a84c"><polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9"/></svg></span>
+            </div>
+
+            <form>
+                <div class="field"><label>📌 نوع الخدمة المطلوبة</label><div class="input-group"><span class="pref-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%238b6914" width="19" height="19"><path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM12 17L7 12H10V8H14V12H17L12 17Z"/></svg></span><select required><option value="">-- اختر الخدمة المباركة --</option><option>🕋 حج (فريضة)</option><option>🕌 عمرة (زيارة)</option><option>📘 استخراج جواز سفر</option><option>✈️ سفريات وسياحة دينية</option><option>💳 إصدار بطاقات إلكترونية</option><option>📋 تصاريح خاصة بالحرمين</option></select></div></div>
+
+                <div class="field"><label>📸 صورة الجواز (واضحة وأصلية)</label><div class="input-group"><span class="pref-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%238b6914" width="19" height="19"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="%238b6914" stroke-width="2"/><circle cx="8.5" cy="8.5" r="1.8" fill="%238b6914"/><path d="M3 16 L8 11 L12 15 L16 10 L21 16" fill="none" stroke="%238b6914" stroke-width="1.6"/></svg></span><input type="file" accept="image/*" required></div></div>
+
+                <div class="field"><label>🆔 صورة إقامة المستضيف (سارية المفعول)</label><div class="input-group"><span class="pref-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%238b6914" width="19" height="19"><rect x="2" y="4" width="20" height="14" rx="3" fill="none" stroke="%238b6914" stroke-width="2"/><circle cx="12" cy="11" r="3" fill="none" stroke="%238b6914" stroke-width="1.5"/><rect x="7" y="16" width="10" height="4" rx="2" fill="%238b6914" opacity="0.3"/></svg></span><input type="file" accept="image/*" required></div></div>
+
+                <div class="field"><label>📱 رقم جوال المستضيف (المفعل في أبشر)</label><div class="input-group"><span class="pref-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%238b6914" width="19" height="19"><rect x="5" y="1" width="14" height="22" rx="3" fill="none" stroke="%238b6914" stroke-width="2"/><line x1="12" y1="18" x2="12" y2="19" stroke="%238b6914" stroke-width="2.5" stroke-linecap="round"/></svg></span><input type="tel" placeholder="05XXXXXXXX" required></div></div>
+
+                <div class="field"><label>📅 تاريخ الدخول الفعلي</label><div class="input-group"><span class="pref-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%238b6914" width="19" height="19"><rect x="2" y="3" width="20" height="19" rx="3" fill="none" stroke="%238b6914" stroke-width="2"/><line x1="2" y1="9" x2="22" y2="9" stroke="%238b6914" stroke-width="1.5"/><line x1="7" y1="1" x2="7" y2="5" stroke="%238b6914" stroke-width="1.8" stroke-linecap="round"/><line x1="17" y1="1" x2="17" y2="5" stroke="%238b6914" stroke-width="1.8" stroke-linecap="round"/></svg></span><input type="date" required></div></div>
+
+                <div class="field"><label>📎 رفع الضمانة التجارية (PDF أو صورة)</label><div class="input-group"><span class="pref-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%238b6914" width="19" height="19"><path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2Z" fill="none" stroke="%238b6914" stroke-width="2"/><polyline points="14,2 14,8 20,8" fill="none" stroke="%238b6914" stroke-width="2"/><line x1="8" y1="13" x2="16" y2="13" stroke="%238b6914" stroke-width="1.5"/><line x1="8" y1="17" x2="16" y2="17" stroke="%238b6914" stroke-width="1.5"/></svg></span><input type="file" accept=".pdf,.jpg,.png" required></div></div>
+
+                <button type="submit" class="btn-holy">
+                    <span class="btn-svg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23faf0d7" width="20" height="20"><path d="M3.4 20.4L20.85 12.92C21.66 12.57 21.66 11.43 20.85 11.08L3.4 3.6C2.74 3.31 2.01 3.8 2.01 4.51L2 9.12C2 9.62 2.37 10.05 2.87 10.11L17 12L2.87 13.88C2.37 13.95 2 14.38 2 14.88L2.01 19.49C2.01 20.2 2.74 20.69 3.4 20.4Z"/></svg></span>
+                    إرسال الطلب واعتماد المعاملة
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- ==================== الفوتر ==================== -->
+    <footer class="footer-holy">
+        <div class="ft-ornament">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 22" width="210" height="22">
+                <line x1="5" y1="11" x2="70" y2="11" stroke="%23c9a84c" stroke-width="1.2" opacity="0.4"/>
+                <path d="M90 6 Q105 2 105 11 Q105 20 90 16" fill="none" stroke="%23c9a84c" stroke-width="1.5"/>
+                <circle cx="105" cy="11" r="2.5" fill="%23c9a84c"/>
+                <line x1="125" y1="11" x2="205" y2="11" stroke="%23c9a84c" stroke-width="1.2" opacity="0.4"/>
+            </svg>
+        </div>
+        <p>﴿ رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ ﴾</p>
+        <p>نسأل الله القبول وحسن الخدمة لبيته الحرام</p>
+        <p>جميع الحقوق محفوظة © 2026 مؤسسة أسامة الكليبي للسفريات والسياحة</p>
+        <p>خادم ضيوف الرحمن بكل فخر واعتزاز</p>
+        <p class="dev">🖥️ تطوير المواقع: المهندس أبو وعد هيثم</p>
+    </footer>
+
+    <script>
+        (function() {
+            const lines = document.querySelectorAll('.spiritual-line');
+            const dots = document.querySelectorAll('.prayer-dot');
+            const divider = document.getElementById('sacredDivider');
+            let idx = 0;
+            const total = lines.length;
+            const stay = 4000;
+            let timer;
+
+            function reveal(i) {
+                lines.forEach(l => l.classList.remove('revealed', 'fading'));
+                dots.forEach(d => d.classList.remove('chosen'));
+                divider.classList.remove('visible');
+                lines[i].classList.add('revealed');
+                dots[i].classList.add('chosen');
+                setTimeout(() => {
+                    divider.classList.add('visible');
+                    const p = divider.querySelector('path');
+                    if (p) { p.style.animation = 'none'; p.offsetHeight; p.style.animation = 'holyDraw 2.2s ease-in-out forwards'; }
+                }, 320);
+                idx = i;
+            }
+
+            function next() {
+                const old = idx;
+                const nxt = (idx + 1) % total;
+                lines[old].classList.add('fading');
+                lines[old].classList.remove('revealed');
+                divider.classList.remove('visible');
+                setTimeout(() => { lines[old].classList.remove('fading'); reveal(nxt); }, 450);
+            }
+
+            function start() { reveal(0); timer = setInterval(next, stay); }
+
+            dots.forEach(d => {
+                d.addEventListener('click', function() {
+                    const i = parseInt(this.getAttribute('data-pd'));
+                    if (i === idx) return;
+                    clearInterval(timer);
+                    lines[idx].classList.add('fading');
+                    lines[idx].classList.remove('revealed');
+                    divider.classList.remove('visible');
+                    setTimeout(() => { lines[idx].classList.remove('fading'); reveal(i); timer = setInterval(next, stay); }, 450);
+                });
+            });
+
+            start();
+            window.addEventListener('beforeunload', () => clearInterval(timer));
+        })();
+    </script>
+</body>
+</html>
